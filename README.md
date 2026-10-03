@@ -3,9 +3,9 @@
 ---
 
 ### Tech Stack
-* **Embedded:** CYD 2432S028, M5StickC Plus2, M5Stack Cardputer ADV+8GB MicroSD
+* **Embedded:** CYD 2432S028, M5StickC Plus2, M5Stack Cardputer ADV+8GB MicroSD, T-Embed CC1101, Arduino UNO, Arduino NANO
 * **Software:** Python, C++ for low-level systems.
-* **OS:** Arch Linux
+* **OS:** arch linux+windows 11
 
 ---
 

@@ -3,7 +3,7 @@
 ### Tech Stack
 * **Embedded:** CYD 2432S028, M5StickC Plus2, M5Stack Cardputer ADV+8GB MicroSD, T-Embed CC1101, Arduino UNO, Arduino NANO
 * **Software:** Python, C++ for low-level systems.
-* **OS:** Windows 10
+* **OS:** Windows 10 *
  Ваш телефон скоро перестанет быть вашим. Начиная с 2027 года, тихое обновление от Google будет блокировать каждое Android-приложение, разработчик которого не зарегистрировался в Google, не подписал их контракт, не заплатил, не идентифицировал себя через государственное удостоверение личности.  Каждое приложение и каждое устройство, по всему миру, без возможности отказаться. 
 
 # KEEP ANDROID OPEN: https://keepandroidopen.org/ru/
